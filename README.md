@@ -2,22 +2,34 @@
 
 ![Sheraz Zafar: Senior Full-Stack & Systems Engineer](profile-banner.svg)
 
-I build SaaS products and keep them working in production. My work spans backend APIs, tenant isolation, real-time workflows, AI integrations, and the interfaces people use every day.
+I build and maintain SaaS products, with a focus on the parts that are hard to get right in production: tenant boundaries, real-time workflows, data reconciliation, and safe handovers.
 
-[Portfolio](https://www.sherazdevsolutions.com/) · [LinkedIn](https://www.linkedin.com/in/sheraz-zafar-3a166321b/) · [Discuss a project](https://www.sherazdevsolutions.com/#contact)
+[Portfolio](https://www.sherazdevsolutions.com/) · [Hire me](https://www.sherazdevsolutions.com/hire/) · [LinkedIn](https://www.linkedin.com/in/sheraz-zafar-3a166321b/)
 
-## Open-source engineering tools
+## Start here
 
-| Project | What it helps you do |
+| If you're working on… | Try this |
 | --- | --- |
-| [Voice Turn Lab](https://github.com/sheraz-zafar/voice-turn-lab) | See latency by stage in a voice pipeline and spot interrupted or incomplete turns. |
-| [WAV Intake Check](https://github.com/sheraz-zafar/wav-intake-check) | Catch sample-rate or format mismatches, silence, and clipping before audio reaches a voice pipeline. |
-| [CSV Reconcile](https://github.com/sheraz-zafar/csv-reconcile) | Compare exports by stable keys and report exactly which records changed. |
-| [Cited Document Retrieval Reference](https://github.com/sheraz-zafar/cited-document-retrieval-reference) | Run a small retrieval pipeline that ranks passages, cites sources, and abstains when evidence is weak. |
+| A voice app that feels slow or drops turns | [Voice Turn Lab](https://github.com/sheraz-zafar/voice-turn-lab) breaks down latency by stage and surfaces interrupted or incomplete turns. |
+| Audio that fails before it reaches transcription | [WAV Intake Check](https://github.com/sheraz-zafar/wav-intake-check) checks sample rate, format, silence, and clipping. |
+| A data migration or handover with two CSV exports to compare | [CSV Reconcile](https://github.com/sheraz-zafar/csv-reconcile) uses business keys instead of row order and reports added, missing, and changed records. |
+| Retrieval that needs to cite evidence or abstain | [Cited Document Retrieval Reference](https://github.com/sheraz-zafar/cited-document-retrieval-reference) demonstrates passage ranking, source citations, and what to do when evidence is weak. |
 
-## Engineering focus
+### Try CSV Reconcile
 
-- **Real-time systems:** Voice and WebRTC workflows, event lifecycles, latency measurement, and failure handling.
-- **Backend and data:** Node.js, NestJS, Laravel, Django, PostgreSQL, Redis, queues, and tenant isolation.
-- **Product engineering:** TypeScript, React, Next.js, and operational interfaces with clear access rules.
-- **Production reliability:** Debugging failures, making releases safer, and turning lessons into runnable examples.
+From the [repository](https://github.com/sheraz-zafar/csv-reconcile), run the example with Python 3.9 or newer. No dependencies to install.
+
+```bash
+python3 reconcile.py before.csv after.csv --key warehouse --key sku --decimal price
+```
+
+The example shows one added row, one missing row, one changed record, and two unchanged rows. For a bug report, share a small synthetic input and what you expected to see. Don't attach production exports.
+
+## How I work
+
+- **Product systems:** Model roles and branch-level access alongside the workflow they protect, not as an afterthought.
+- **Backend and data:** Build APIs and background workflows with TypeScript, NestJS, PostgreSQL, and Redis. My production work also includes Django and Laravel.
+- **Reliability:** Reproduce one failure, preserve an example, and make the result checkable before changing more of the system.
+- **Real-time and AI:** Treat latency, partial failures, and evidence quality as product behavior, not just infrastructure metrics.
+
+I'm interested in remote engineering work and scoped engagements on existing products. If you're handing over a system, send me the workflow that needs to work first and what a good outcome looks like.

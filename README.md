@@ -1,35 +1,33 @@
 # Sheraz Zafar
 
-![Sheraz Zafar: Senior Full-Stack & Systems Engineer](profile-banner.svg)
+**Senior Full-Stack & Systems Engineer** · Pakistan · Remote
 
-I build and maintain SaaS products, with a focus on the parts that are hard to get right in production: tenant boundaries, real-time workflows, data reconciliation, and safe handovers.
+I build software people rely on to run their operations: inventory tools, reporting dashboards, and the APIs and background jobs behind them. Over 5+ years, I’ve worked across product delivery and production debugging, from deciding what the UI should show to tracing why the underlying data disagrees.
 
-[Portfolio](https://www.sherazdevsolutions.com/) · [Hire me](https://www.sherazdevsolutions.com/hire/) · [LinkedIn](https://www.linkedin.com/in/sheraz-zafar-3a166321b/)
+[Portfolio & case studies](https://www.sherazdevsolutions.com/) · [LinkedIn](https://www.linkedin.com/in/sheraz-zafar-3a166321b/) · [Work with me](https://www.sherazdevsolutions.com/hire/)
 
-## Start here
+---
 
-| If you're working on… | Try this |
-| --- | --- |
-| A voice app that feels slow or drops turns | [Voice Turn Lab](https://github.com/sheraz-zafar/voice-turn-lab) breaks down latency by stage and surfaces interrupted or incomplete turns. |
-| Audio that fails before it reaches transcription | [WAV Intake Check](https://github.com/sheraz-zafar/wav-intake-check) checks sample rate, format, silence, and clipping. |
-| A data migration or handover with two CSV exports to compare | [CSV Reconcile](https://github.com/sheraz-zafar/csv-reconcile) uses business keys instead of row order and reports added, missing, and changed records. |
-| Retrieval that needs to cite evidence or abstain | [Cited Document Retrieval Reference](https://github.com/sheraz-zafar/cited-document-retrieval-reference) demonstrates passage ranking, source citations, and what to do when evidence is weak. |
+## Selected engineering work
 
-### Try CSV Reconcile
+**Inventory, access, and reporting**  
+Built QR-based inventory flows and branch-level stock screens in Next.js against Django services. Implemented owner and role-management interfaces, and delivered **seven admin reports** with filters, drill-downs, and CSV exports. Redesigned the overview dashboard and traced reconciliation discrepancies back to their source.
 
-From the [repository](https://github.com/sheraz-zafar/csv-reconcile), run the example with Python 3.9 or newer. No dependencies to install.
+**Multi-tenant SaaS and background processing**  
+Built SaaS architecture with NestJS, PostgreSQL, Redis, and Next.js. Worked across tenant isolation, authentication, real-time dashboards, and background data processing. On a logistics product, delivered PDF and spreadsheet ingestion and deterministic quote comparisons.
 
-```bash
-python3 reconcile.py before.csv after.csv --key warehouse --key sku --decimal price
-```
+**Product delivery and real-time integrations**  
+Led delivery coordination for a partner operations portal and implemented role-based navigation, signed image uploads, and admin content tools. Also built integrations spanning voice, telephony, events, and real-time application state.
 
-The example shows one added row, one missing row, one changed record, and two unchanged rows. For a bug report, share a small synthetic input and what you expected to see. Don't attach production exports.
+## Open-source projects
 
-## How I work
+- **[Voice Turn Lab](https://github.com/sheraz-zafar/voice-turn-lab)** breaks voice latency down by stage and surfaces interrupted or incomplete turns.
+- **[CSV Reconcile](https://github.com/sheraz-zafar/csv-reconcile)** matches exports on business keys rather than row order, then reports added, missing, and changed records.
+- **[Cited Document Retrieval Reference](https://github.com/sheraz-zafar/cited-document-retrieval-reference)** demonstrates passage ranking, source citations, and abstaining when the evidence is weak.
+- **[WAV Intake Check](https://github.com/sheraz-zafar/wav-intake-check)** catches sample-rate, format, silence, and clipping problems before audio reaches transcription.
 
-- **Product systems:** Model roles and branch-level access alongside the workflow they protect, not as an afterthought.
-- **Backend and data:** Build APIs and background workflows with TypeScript, NestJS, PostgreSQL, and Redis. My production work also includes Django and Laravel.
-- **Reliability:** Reproduce one failure, preserve an example, and make the result checkable before changing more of the system.
-- **Real-time and AI:** Treat latency, partial failures, and evidence quality as product behavior, not just infrastructure metrics.
+## Tools I reach for
 
-I'm interested in remote engineering work and scoped engagements on existing products. If you're handing over a system, send me the workflow that needs to work first and what a good outcome looks like.
+**Product:** TypeScript, React, Next.js · **Backend & data:** Node.js, NestJS, Django, Laravel, PostgreSQL, Redis · **Delivery:** Docker, Linux, AWS, CI/CD
+
+I’m open to remote product engineering roles and scoped engagements on existing products. If we’re talking about a project, start with the workflow that needs to work better and what a good result looks like.

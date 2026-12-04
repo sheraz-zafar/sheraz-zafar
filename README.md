@@ -1,62 +1,27 @@
-<img src="profile-banner.svg" width="960" alt="Sheraz Zafar, Product and Systems Engineering. Pakistan · Remote." />
+<picture><img width="960" src="./profile-banner.svg" alt="Sheraz Zafar | Senior Full-Stack &amp; Systems Engineer"></picture>
 
-# Sheraz Zafar
+[**Portfolio & case studies**](https://www.sherazdevsolutions.com/) · [**Open-source tools**](#open-source-tools) · [**LinkedIn**](https://www.linkedin.com/in/sheraz-zafar-3a166321b/) · [**Work with me**](https://www.sherazdevsolutions.com/hire/)
 
-**Senior Full-Stack & Systems Engineer** · 5+ years in production software · Pakistan / Remote
+## What I build
 
-I build operational software: the screens people use to do their work, the APIs and jobs behind them, and the checks that catch bad data before it becomes someone else’s problem.
+I’m Sheraz, a software engineer in Pakistan working remotely. Across 5+ years in product engineering, I’ve worked from the operator’s screen down to the database and through the failures that happen after release.
 
-**[Portfolio & case studies](https://www.sherazdevsolutions.com/)** · **[Work with me](https://www.sherazdevsolutions.com/hire/)** · [LinkedIn](https://www.linkedin.com/in/sheraz-zafar-3a166321b/)
+| Selected work | What I owned |
+| --- | --- |
+| **Inventory, permissions & reporting** | Built QR inventory screens, owner and role-management flows, and seven admin reports with filters and CSV exports. Traced discrepancies between dashboard totals and backend records. |
+| **Multi-tenant SaaS** | Built tenant isolation, authentication, real-time dashboards, and backend data processing with NestJS, PostgreSQL, Redis, and Next.js. |
+| **Voice & real-time integrations** | Built voice and telephony workflows and debugged an expired-token reconnect issue that could leave the UI and backend session out of sync. |
+| **Document workflows** | Shipped PDF and spreadsheet ingestion and repeatable quote comparisons for a logistics product. |
 
-[Selected work](#selected-engineering-work) · [Open source](#open-source-workbench) · [Toolkit](#engineering-toolkit)
+Client code and data stay private. The repositories below use independent implementations and synthetic examples.
 
----
+## Open-source tools
 
-## Selected engineering work
+| Project | Start here if… |
+| --- | --- |
+| [CSV Reconcile](https://github.com/sheraz-zafar/csv-reconcile) | Two exports disagree and you need the exact changes by business key. |
+| [Voice Turn Lab](https://github.com/sheraz-zafar/voice-turn-lab) | A voice turn feels slow and you need to see which stage is responsible. |
+| [Cited Document Retrieval](https://github.com/sheraz-zafar/cited-document-retrieval-reference) | You need a small runnable example of grounded retrieval that can abstain when evidence is weak. |
+| [WAV Intake Check](https://github.com/sheraz-zafar/wav-intake-check) | You want to catch silence, clipping, or unsupported audio formats before transcription. |
 
-### 01 / Inventory, access & reporting
-
-Built QR inventory and branch-level stock flows in **Next.js** against **Django** services. Implemented owner and role-management screens, delivered **seven admin reports** with drill-downs and CSV exports, and traced reconciliation discrepancies across the dashboard and backend.
-
-### 02 / Multi-tenant SaaS & data workflows
-
-Built tenant isolation, authentication, dashboards, and background processing with **NestJS, PostgreSQL, Redis, and Next.js**. Separately shipped PDF and spreadsheet ingestion and deterministic quote comparisons for a logistics product.
-
-### 03 / Partner operations & real-time integrations
-
-Coordinated delivery for a partner portal and built role-based navigation, signed image uploads, and admin tools. Built voice and telephony integrations, and debugged session behavior when a WebSocket reconnected with an expired token.
-
-*Client code and data stay private. The public repositories below are standalone examples.*
-
----
-
-## Open-source workbench
-
-**[CSV Reconcile ↗](https://github.com/sheraz-zafar/csv-reconcile)** · `Python`  
-Compare two exports by business keys, not row order. Report additions, missing records, and changed values.
-
-**[Voice Turn Lab ↗](https://github.com/sheraz-zafar/voice-turn-lab)** · `Real-time systems`  
-Break voice latency down by stage and surface interrupted or incomplete turns.
-
-**[Cited Document Retrieval ↗](https://github.com/sheraz-zafar/cited-document-retrieval-reference)** · `Applied AI`  
-Rank passages, attach source citations, and abstain when the evidence is weak.
-
-**[WAV Intake Check ↗](https://github.com/sheraz-zafar/wav-intake-check)** · `Audio tooling`  
-Catch format, sample-rate, silence, and clipping issues before transcription.
-
-<details>
-<summary><strong>Try a CSV Reconcile example</strong></summary>
-
-From the repository, run with Python 3.9 or newer. No dependencies to install:
-
-```bash
-python3 reconcile.py before.csv after.csv --key warehouse --key sku --decimal price
-```
-
-</details>
-
-## Engineering toolkit
-
-**Product UI** · TypeScript, React, Next.js  
-**Backend & data** · Node.js, NestJS, Django, Laravel, PostgreSQL, Redis, BullMQ  
-**Real-time & delivery** · WebRTC, WebSockets, Docker, AWS, Linux, CI/CD
+**Usually working with:** TypeScript, React and Next.js on the product side; NestJS, Django or Laravel behind the interface; PostgreSQL, Redis, WebSockets, WebRTC, Docker and cloud delivery where the work calls for them.

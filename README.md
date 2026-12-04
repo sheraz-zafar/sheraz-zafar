@@ -19,6 +19,8 @@ Client code and data stay private. The repositories below use independent implem
 
 | Project | Start here if… |
 | --- | --- |
+| [JSON Contract Diff](https://github.com/sheraz-zafar/json-contract-diff) | You want a readable diff of API response shapes without printing sample values. |
+| [Retry Budget](https://github.com/sheraz-zafar/retry-budget) | You need to check how many full attempts fit before a deadline. |
 | [CSV Reconcile](https://github.com/sheraz-zafar/csv-reconcile) | Two exports disagree and you need the exact changes by business key. |
 | [Voice Turn Lab](https://github.com/sheraz-zafar/voice-turn-lab) | A voice turn feels slow and you need to see which stage is responsible. |
 | [Cited Document Retrieval](https://github.com/sheraz-zafar/cited-document-retrieval-reference) | You need a small runnable example of grounded retrieval that can abstain when evidence is weak. |

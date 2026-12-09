@@ -32,3 +32,8 @@ Client code and data stay private. The repositories below use independent implem
 ## Production case study
 
 [Multi-location POS reporting](https://www.sherazdevsolutions.com/case-studies/pos-saas-reporting/) documents my frontend ownership of seven admin reporting screens with filters and CSV exports. It separates production work from a runnable, synthetic CSV reconciliation example.
+
+
+## Flagship SaaS reference
+
+[Run the SaaS Reliability Reference](https://github.com/sheraz-zafar/saas-reliability-reference): a synthetic Next.js and PostgreSQL workspace with tenant isolation, RBAC, Stripe test billing, and durable job recovery.

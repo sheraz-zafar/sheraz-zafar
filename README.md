@@ -4,13 +4,13 @@
 
 ## What I build
 
-I’m Sheraz, a software engineer in Pakistan working remotely. Across 5+ years in product engineering, I’ve worked from the operator’s screen down to the database and through the failures that happen after release.
+I’m Sheraz Zafar, a senior product and systems engineer based in Pakistan, working remotely. Across five years of product engineering, I’ve worked from the operator’s screen down to the database and through the failures that happen after release.
 
 | Selected work | What I owned |
 | --- | --- |
 | **Inventory, permissions & reporting** | Built QR inventory screens, owner and role-management flows, and seven admin reports with filters and CSV exports. Traced discrepancies between dashboard totals and backend records. |
 | **Multi-tenant SaaS** | Built tenant isolation, authentication, real-time dashboards, and backend data processing with NestJS, PostgreSQL, Redis, and Next.js. |
-| **Voice & real-time integrations** | Built voice and telephony workflows and debugged an expired-token reconnect issue that could leave the UI and backend session out of sync. |
+| **Voice & real-time integrations** | Built voice and telephony workflows and debugged an expired-token reconnect issue that could leave the UI and backend session out of sync. See the [independent recovery lab](https://github.com/sheraz-zafar/realtime-session-recovery-lab) for a runnable synthetic example. |
 | **Document workflows** | Shipped PDF and spreadsheet ingestion and repeatable quote comparisons for a logistics product. |
 
 Client code and data stay private. The repositories below use independent implementations and synthetic examples.

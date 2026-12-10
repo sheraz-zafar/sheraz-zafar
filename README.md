@@ -4,14 +4,15 @@
 
 ## What I build
 
-I’m Sheraz Zafar, a senior product and systems engineer based in Pakistan, working remotely. Across five years of product engineering, I’ve worked from the operator’s screen down to the database and through the failures that happen after release.
+I’m Sheraz Zafar, a senior full-stack and systems engineer based in Pakistan, working remotely. Across 5+ years of product engineering, I’ve worked from the operator’s screen down to the database and through the failures that happen after release.
 
 | Selected work | What I owned |
 | --- | --- |
-| **Inventory, permissions & reporting** | Built QR inventory screens, owner and role-management flows, and seven admin reports with filters and CSV exports. Traced discrepancies between dashboard totals and backend records. |
+| **Enterprise software & computer vision** | Coordinated delivery of a partner portal and implemented role-based navigation and admin workflows. On a separate product, built camera-monitoring interfaces and integrated detection webhooks. |
 | **Multi-tenant SaaS** | Built tenant isolation, authentication, real-time dashboards, and backend data processing with NestJS, PostgreSQL, Redis, and Next.js. |
 | **Voice & real-time integrations** | Built voice and telephony workflows and debugged an expired-token reconnect issue that could leave the UI and backend session out of sync. See the [independent recovery lab](https://github.com/sheraz-zafar/realtime-session-recovery-lab) for a runnable synthetic example. |
 | **Document workflows** | Shipped PDF and spreadsheet ingestion and repeatable quote comparisons for a logistics product. |
+| **Inventory, permissions & reporting** | Built QR inventory screens, owner and role-management flows, and seven admin reports with filters and CSV exports. Traced discrepancies between dashboard totals and backend records. |
 
 Client code and data stay private. The repositories below use independent implementations and synthetic examples.
 
@@ -27,6 +28,8 @@ Client code and data stay private. The repositories below use independent implem
 | [WAV Intake Check](https://github.com/sheraz-zafar/wav-intake-check) | You want to catch silence, clipping, or unsupported audio formats before transcription. |
 
 **Usually working with:** TypeScript, React and Next.js on the product side; NestJS, Django or Laravel behind the interface; PostgreSQL, Redis, WebSockets, WebRTC, Docker and cloud delivery where the work calls for them.
+
+**Additional languages and mobile frameworks:** I also work with Go, Rust, Kotlin, React Native, and Flutter when they fit the project. The case studies and repositories describe the stack used in each build.
 
 
 ## Production case study

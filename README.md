@@ -18,7 +18,7 @@ Client code and data stay private. The repositories below use independent implem
 
 ## Open-source tools
 
-**New: [Reliability Field Labs](https://github.com/sheraz-zafar/reliability-field-labs)** — Go admission control for slow dependencies and Rust replay checkpoints for out-of-order workers. Both use synthetic workloads and have reproducible tests.
+**[Reliability Field Labs](https://github.com/sheraz-zafar/reliability-field-labs)** — Five runnable examples in Go, Rust, Kotlin, React Native, and Flutter, covering backend concurrency, replay safety, and mobile state under failure.
 
 | Project | Start here if… |
 | --- | --- |
